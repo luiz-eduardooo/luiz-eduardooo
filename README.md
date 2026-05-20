@@ -35,9 +35,3 @@ Gosto de construir aplicações completas — do banco de dados à interface —
 - LinkedIn: https://www.linkedin.com/in/luiz-eduardox/
 
 ---
-
-## 📊 GitHub Stats
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=luiz-eduardooo&show_icons=true&hide_border=true&count_private=true)
-
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=luiz-eduardooo&layout=compact&hide_border=true)
